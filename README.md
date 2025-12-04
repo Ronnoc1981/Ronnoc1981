@@ -1,4 +1,4 @@
-## Hi there 👋
+## The Realm Awaits 🧙
 
 <!--
 **Ronnoc1981/Ronnoc1981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Tetris using python is coming soon. 
+
+Playing Tetris is hard, 
+    
+    print("coding is harder.")
+
+
+⚡ Fun fact: I spend most weekends playing Dungeons and Dragons with some friends.
+
